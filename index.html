@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NovaSkill — свой отдел продаж</title>
+<meta name="description" content="Сколько менеджеров нужно NovaSkill и с каких заявок начать переход. Динамика за лето 2026 года, воронка и калькулятор смены.">
+<meta name="theme-color" content="#f8f9fc">
+<link rel="icon" href="assets/nova.svg">
+<link rel="preload" as="font" href="assets/manrope-cyrillic.woff2" crossorigin>
+<link rel="preload" as="font" href="assets/manrope-latin.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="model.js"></script><script defer src="report.js"></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="assets/nova.svg" width="32" height="32" alt="">NovaSkill</a>
+<nav aria-label="Разделы отчёта" id="nav"><a href="#overview">Обзор</a><a href="#flow">Поток</a><a href="#speed">Скорость</a><a href="#funnel">Воронка</a><a href="#team">Команда</a></nav>
+<button class="cta" data-open>Показать рекомендацию <svg width="17" height="17" aria-hidden="true"><use href="#arrow"/></svg></button>
+<button id="menu" aria-label="Меню разделов" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arrow" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11" stroke="currentColor" stroke-width="1.8" fill="none"/></symbol></svg>
+<main>
+<section class="wrap intro" id="overview">
+<div class="hero">
+<div class="lead">
+<div class="eyebrow"><i></i> Продажи <span>/</span> Июнь — август 2026</div>
+<h1>Свой отдел<br>продаж<span>.</span></h1>
+<p><strong>Начать с вечерней смены.</strong> Вечером приходит 64% контактов. Передайте своей команде часть горячих заявок, а подрядчика оставьте до проверки результатов.</p>
+<a class="link" href="#team">Рассчитать штат <span aria-hidden="true">↓</span></a>
+</div>
+<figure class="wheel" aria-label="64% контактов поступают с 18:30 до 22:30, остальные 36% — в другое время">
+<div class="ring"><img src="assets/evening.webp" fetchpriority="high" width="1300" height="1066" alt="Из 100 сегментов диаграммы 64 выделены фиолетовым"></div>
+<figcaption><div class="even"><b>64%</b><span>с 18:30 до 22:30</span></div><div class="other"><b>36%</b><span>в остальное время</span></div></figcaption>
+</figure>
+</div>
+<div class="kpis">
+<div><b>×2</b><span>рост числа горячих заявок<br>с июня по август</span></div>
+<div><b>8<small> ч </small>40<small> мин</small></b><span>медиана времени<br>до первого касания</span></div>
+<div><b>7</b><span>менеджеров в смене<br>на обычный день</span></div>
+<div><b>12</b><span>человек в штате 5/2<br>с учётом резерва</span></div>
+</div>
+</section>
+<section class="wrap part" id="flow">
+<div class="topic"><div><div class="tag">01 <em>/</em> Поток обращений</div><h2>Заявок стало вдвое больше</h2></div>
+<div class="switch" id="months" role="group" aria-label="Месяц"><button>Июнь</button><button>Июль</button><button>Август</button></div></div>
+<div class="split">
+<div class="plot">
+<div class="caption"><strong>В среднем за день</strong><span>2026</span></div>
+<div id="bars"></div>
+<div class="legend"><span>Тёплые контакты</span><span>Горячие заявки</span></div>
+</div>
+<div class="explain">
+<div id="daily" aria-live="polite"></div>
+<p class="muted" id="relation"></p>
+<div class="footnote">За лето поток тёплых контактов вырос на 91,3%, горячих заявок — на 100%. Их нельзя просто сложить, поскольку группы могут пересекаться.</div>
+</div>
+</div>
+<div class="launch"><strong>В дни запуска</strong><span><b>420</b> контактов в среднем</span><span><b>690</b> максимум контактов</span><span><b>86</b> максимум горячих заявок</span></div>
+</section>
+<section class="dark" id="speed"><div class="wrap part">
+<div class="tag">02 <em>/</em> Скорость ответа</div><h2>Первое касание занимает часы</h2>
+<div class="split speedbody">
+<div><div class="time">8 <small>ч</small> 40 <small>мин</small></div>
+<p>Медиана первого касания. На 65% входящих сообщений сначала отвечает только автоматика. Менеджер подключается позже или вовсе не вступает в диалог.</p>
+</div>
+<div class="meters"><strong>Получили ответ</strong><div>За 15 минут <b>6%</b></div><div class="track"><i style="width:6%"></i></div><div>За 3 рабочих часа <b>34%</b></div><div class="track"><i style="width:34%"></i></div><p>Доли накопительные. Для пилота отдельно фиксируем время до ответа человека.</p></div>
+</div>
+<details><summary>Как работает подрядчик <span>12 в штате · 9,2 в смене</span></summary>
+<p>На одного менеджера за день приходится 96 попыток звонка, 118 сообщений и 128 минут на телефоне с учётом гудков. Зафиксировано 6,2 часа активности в день.</p>
+<p>Журнал активности не показывает, сколько полезных часов приходится на вечер. Прежде чем увеличивать штат, нужно проверить расписание и очередь обращений по часам.</p></details>
+</div></section>
+<section class="wrap part" id="funnel">
+<div class="topic"><div><div class="tag">03 <em>/</em> Воронка продаж</div><h2>Кому отвечать первым</h2></div>
+<div class="switch" id="types" role="group" aria-label="Тип потока"><button>Тёплые</button><button>Горячие</button></div></div>
+<div class="split">
+<div id="steps"></div>
+<div class="explain">
+<div class="big" id="conversion" aria-live="polite"></div>
+<p id="loss"></p>
+<div class="footnote">Полная оплата у горячих встречается в 6,1 раза чаще (43% против 7%). Дайте им приоритет в очереди. Сравнение групп само по себе не доказывает эффект быстрого ответа.</div>
+</div></div>
+</section>
+<section id="team"><div class="wrap part">
+<div class="topic"><div><div class="tag">04 <em>/</em> Расчёт штата</div><h2>Сколько нужно менеджеров</h2></div>
+<div class="switch" id="schedule" role="group" aria-label="Смен в неделю"><button>График 5/2</button><button>6 смен</button></div></div>
+<div class="calc">
+<div class="controls"><div class="caption"><label for="count">Менеджеров в смене</label><span id="status"></span></div>
+<div class="counter"><button id="minus" aria-label="Убрать менеджера">−</button><output for="count" id="num">7</output><button id="plus" aria-label="Добавить менеджера">+</button></div>
+<input type="range" min="3" max="14" value="7" id="count"><div class="ticks"><span>3</span><button id="reset">Вернуть 7</button><span>14</span></div>
+<p>Для обычного дня нужно 48 полезных часов. Один менеджер даёт около 7 часов. Минимум в смене получаем округлением 48 / 7 вверх.</p>
+</div>
+<div class="math" aria-live="polite"><div id="metrics"></div><div class="roster" id="roster"></div><p id="formula"></p></div>
+</div>
+<details><summary>Как учтены выходные и подмены</summary><p>Отдел работает ежедневно. Чтобы каждый день выводить 7 менеджеров, нужно закрыть 49 смен в неделю. При графике 5/2 минимальный штат составляет 10 человек, при шести сменах — 9. Это два отдельных сценария.</p>
+<p>В модели резерв равен двум сотрудникам сверх расчётного минимума. Один страхует отсутствие коллеги на неделю, второй может выйти на оба вечера запуска. Это допущение для пилота. Уточнить резерв можно по итогам замеров очереди и пропусков смен.</p></details>
+<details><summary>Как закрыть вечер и два дня запуска</summary><p>Базовый вариант на 7 человек — 2 ранние смены с 09:00 до 17:00 и 5 поздних с 15:00 до 23:00. В каждом окне предусмотрен час на перерывы и другие задачи. Перерывы поздней группы распределить до 18:30, в пересменку разобрать накопившуюся очередь.</p>
+<p>При той же доле вечернего потока это около 113 контактов в августовский вечер, 269 в средний день запуска и 442 на максимуме. Пики контактов и заявок могли прийтись на разные дни.</p>
+<p>На оба дня подключить ещё одного человека на позднюю смену. В среднем на запуске получится около 45 новых вечерних контактов на каждого из шести, на максимуме — около 74. Это проверка масштаба, без учёта повторных обращений. Если очередь горячих ждёт больше 15 минут, подключить подрядчика. Длительности обработки нет, поэтому достаточность усиления нужно проверить на пилоте.</p></details>
+</div></section>
+<section class="wrap part decision" id="decision"><div><div class="tag">05 <em>/</em> Решение</div><h2>Сначала пилот, затем переход</h2><p>Сравните работу двух команд на одинаковом потоке, прежде чем отказываться от подрядчика.</p></div>
+<button class="cta" data-open>Показать рекомендацию <svg width="17" height="17" aria-hidden="true"><use href="#arrow"/></svg></button></section>
+</main>
+<footer class="wrap"><span>NovaSkill · Учебный кейс · Июнь — август 2026</span><span>Условные данные CRM, телефонии и платформы курса</span><a href="#top">Наверх ↑</a></footer>
+<dialog aria-labelledby="modalHeading"><button id="close" aria-label="Закрыть" autofocus>×</button>
+<div class="tag">Рекомендация директору</div><h2 id="modalHeading">Начать переход с вечера</h2>
+<p>На четыре вечерних часа приходится 64% контактов. При медиане первого касания 8 ч 40 мин в первую очередь стоит проверить, как быстро команда отвечает на горячие заявки.</p>
+<ol><li><b>Выделить вечернюю группу.</b> На двух запусках случайно делить сопоставимые горячие заявки между своими менеджерами и подрядчиком. Назначить ответственного за каждую заявку.</li>
+<li><b>Дождаться оплат.</b> Через 14 дней после последнего обращения сравнить долю ответов человека за 15 минут и полных оплат в обеих группах. Проверить, не выросла ли очередь тёплых контактов.</li>
+<li><b>Расширять по результатам.</b> Если ответы ускорились, доля оплат не снизилась и расходы на обработку приемлемы, передавать остальной поток поэтапно. При малой выборке продлить пилот.</li></ol>
+<div class="note"><b>Ориентир на полный переход</b><br>7 в смене · 10 в штате при 5/2 · 12 с резервом. До замеров пик страхует подрядчик.</div>
+<p id="choice"></p><form method="dialog"><button class="cta">Вернуться к отчёту</button></form></dialog>
+</body></html>
