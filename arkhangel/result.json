@@ -1,0 +1,47 @@
+{
+  "site": "https://klavinws-star.github.io/novaskill-sales/#team",
+  "demand": 48,
+  "checks": [
+    {
+      "count": 6,
+      "days": 5,
+      "hours": 42,
+      "core": 9,
+      "cover": 11,
+      "status": "Дефицит"
+    },
+    {
+      "count": 7,
+      "days": 5,
+      "hours": 49,
+      "core": 10,
+      "cover": 12,
+      "status": "Баланс"
+    },
+    {
+      "count": 8,
+      "days": 5,
+      "hours": 56,
+      "core": 12,
+      "cover": 14,
+      "status": "Резерв"
+    },
+    {
+      "count": 7,
+      "days": 5,
+      "hours": 49,
+      "core": 10,
+      "cover": 12,
+      "status": "Баланс"
+    },
+    {
+      "count": 7,
+      "days": 6,
+      "hours": 49,
+      "core": 9,
+      "cover": 11,
+      "status": "Баланс"
+    }
+  ],
+  "decision": "Ваш расчёт при 6 сменах в неделю — 7 в день, 9 в штате, 11 с резервом. Баланс по часам в обычный день."
+}
